@@ -1,0 +1,5 @@
+rootProject.name = 'redis'
+
+include 'config-common'
+include 'config-consumer'
+include 'config-modifier'
